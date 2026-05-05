@@ -1,4 +1,4 @@
-# 🛡️ The Odin Project: [Projekt Name]
+# 🛡️ The Odin Project
 
 This project is part of [The Odin Project's](https://www.theodinproject.com/) curriculum. It was built to practice [e.g. DOM Manipulation / CSS Grid / API Integration].
 
